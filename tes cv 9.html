@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner Gabriel Purba | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {font-family: 'Poppins', sans-serif; margin:0; background:#0f172a; color:#e2e8f0;}
+    header {text-align:center; padding:60px 20px; background:linear-gradient(135deg,#1e293b,#0f172a);}    
+    header h1 {margin:0; font-size:36px;}
+    header p {opacity:0.8;}
+    .container {max-width:1000px; margin:auto; padding:20px;}
+    section {margin-bottom:30px; padding:20px; background:#1e293b; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.3);}    
+    h2 {border-left:5px solid #38bdf8; padding-left:10px;}
+    ul {line-height:1.8;}
+
+    .skills-group {margin-top:10px;}
+    .skills-group h3 {margin-bottom:10px; color:#38bdf8;}
+    .skills span {display:inline-block; background:#334155; padding:8px 12px; margin:5px; border-radius:20px;}
+
+    /* Popup Certificate */
+    .cert-item {position:relative; cursor:pointer;}
+    .popup {
+      display:none;
+      position:absolute;
+      top:25px;
+      left:0;
+      background:#0f172a;
+      padding:10px;
+      border-radius:10px;
+      width:250px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.5);
+      font-size:14px;
+      z-index:10;
+    }
+    .cert-item:hover .popup {
+      display:block;
+    }
+
+    footer {text-align:center; padding:20px; opacity:0.6;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Winner Gabriel Purba</h1>
+  <p>Quality Control | Kimia Analis</p>
+</header>
+
+<div class="container">
+
+<section>
+  <h2>Profil</h2>
+  <p>Lulusan Kimia Analis dengan pengalaman praktik di bidang Quality Control. Terbiasa melakukan analisis viskositas, pH, dan pengujian bahan menggunakan instrumen laboratorium seperti UV-Vis, HPLC, dan GC. Memiliki ketelitian tinggi dan mampu bekerja dalam tim.</p>
+</section>
+
+<section>
+  <h2>Pengalaman</h2>
+  <ul>
+    <li><b>Quality Control Intern – PT. Cedefindo (2024)</b></li>
+    <li>Menganalisis ±20 sampel per hari (viskositas, pH, organoleptik)</li>
+    <li>Melakukan validasi alat ukur untuk menjaga akurasi hasil uji</li>
+    <li>Mengidentifikasi kualitas bahan baku melalui indeks bias dan titik leleh</li>
+  </ul>
+
+  <ul style="margin-top:15px;">
+    <li><b>Quality Control – PT. Esja Utama (Januari 2026 – Sekarang)</b></li>
+    <li>Melakukan pengawasan kualitas pada proses produksi es batu mulai dari bahan baku hingga produk akhir</li>
+    <li>Menguji kualitas air dan bahan penjernih untuk memastikan kesesuaian dengan standar produksi</li>
+    <li>Memantau laju produksi guna menjaga efisiensi dan konsistensi output</li>
+    <li>Melakukan pengujian mikrobiologi untuk menjamin keamanan produk</li>
+    <li>Memastikan produk telah memenuhi standar kualitas sebelum proses pengemasan</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Pendidikan</h2>
+  <ul>
+    <li>Caraka Nusantara (2021 - 2025)</li>
+    <li>Jurusan Kimia Analis</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Keahlian</h2>
+
+  <div class="skills-group">
+    <h3>Hard Skills</h3>
+    <div class="skills">
+      <span>pH Analysis</span>
+      <span>Viscosity Testing</span>
+      <span>UV-Vis</span>
+      <span>HPLC</span>
+      <span>GC</span>
+      <span>AAS</span>
+      <span>Microsoft Excel</span>
+    </div>
+  </div>
+
+  <div class="skills-group">
+    <h3>Soft Skills</h3>
+    <div class="skills">
+      <span>Teliti</span>
+      <span>Komunikasi</span>
+      <span>Kerja Tim</span>
+      <span>Disiplin</span>
+      <span>Manajemen Waktu</span>
+    </div>
+  </div>
+
+</section>
+
+<section>
+  <h2>Sertifikat</h2>
+  <ul>
+    <li class="cert-item">Analisis Titrimetri (2025)
+      <div class="popup">Mempelajari teknik titrasi asam-basa, redoks, dan kompleksometri untuk analisis kuantitatif.</div>
+    </li>
+    <li class="cert-item">Analisis Mikrobiologi (2025)
+      <div class="popup">Pengujian mikroorganisme pada sampel menggunakan metode kultur dan identifikasi bakteri.</div>
+    </li>
+    <li class="cert-item">Analisis KCKT (HPLC) (2025)
+      <div class="popup">Pengoperasian HPLC untuk analisis senyawa kimia dengan tingkat akurasi tinggi.</div>
+    </li>
+    <li class="cert-item">Spektrofotometri UV-Vis (2025)
+      <div class="popup">Pengukuran absorbansi untuk menentukan konsentrasi larutan.</div>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Kontak</h2>
+  <p>Email: winnerpurba9@gmail.com</p>
+  <p>Phone: <span class="phone" onclick="toggleQR()">+62 858-9378-0184 (klik untuk lihat QR)</span></p>
+  
+  <div id="qrBox" style="display:none; margin-top:10px;">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=tel:+6285893780184" alt="QR Code" style="width:150px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.5);">
+  </div>
+</section>
+
+<script>
+function toggleQR() {
+  var box = document.getElementById("qrBox");
+  box.style.display = box.style.display === "none" ? "block" : "none";
+}
+</script>
+
+</div>
+
+<footer>
+  <p>© 2026 Winner Gabriel | Portfolio</p>
+</footer>
+
+</body>
+</html>
